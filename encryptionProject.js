@@ -1,12 +1,9 @@
 const readline = require("readline");
-
-// CLI interface
 const rl = readline.createInterface({
     input: process.stdin,
     output: process.stdout
 });
 
-// Encrypt function (Caesar Cipher)
 function encrypt(text, shift) {
     return text
         .split("")
@@ -29,12 +26,10 @@ function encrypt(text, shift) {
         .join("");
 }
 
-// Decrypt function
 function decrypt(text, shift) {
     return encrypt(text, (26 - shift) % 26);
 }
 
-// User input
 rl.question("Enter text to encrypt: ", (text) => {
     rl.question("Enter shift key (number): ", (shiftInput) => {
 
