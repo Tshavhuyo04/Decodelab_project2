@@ -1,0 +1,11 @@
+{
+  "name": "Decodelab_project2",
+  "version": "1.0.0",
+  "description": "Caesar Cipher Encryption & Decryption Tool (DecodeLabs Project 2)",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js"
+  },
+  "author": "Nyamutambo Tshavhuyo",
+  "license": "MIT"
+}
